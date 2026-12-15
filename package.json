@@ -1,0 +1,1 @@
+{"name":"syncintent-portfolio","private":true,"type":"module","scripts":{"dev":"vite --host 0.0.0.0","build":"vite build"},"dependencies":{"@fontsource-variable/space-grotesk":"^5.3.1","framer-motion":"^12","react":"^19","react-dom":"^19"},"devDependencies":{"@tailwindcss/vite":"^4","tailwindcss":"^4","vite":"^7"}}
